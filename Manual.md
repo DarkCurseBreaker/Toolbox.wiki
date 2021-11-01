@@ -1,7 +1,7 @@
 ## _**Visit the [Installation]() page for install instructions**_
 
 ## Technical Details
-* [Installation]()
+* [Installation](https://github.com/DarkCurseBreaker/Toolbox/wiki/Installation)
 * [Customization]()
 * [Credits]()
 
