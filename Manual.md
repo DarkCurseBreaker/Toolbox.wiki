@@ -1,5 +1,3 @@
-# Manual
-
 ## _**Visit the [Installation]() page for install instructions**_
 
 ## Technical Details
