@@ -1,4 +1,4 @@
-## _**Visit the [Installation]() page for install instructions**_
+## _**Visit the [Installation](https://github.com/DarkCurseBreaker/Toolbox/wiki/Installation) page for install instructions**_
 
 ## Technical Details
 * [Installation](https://github.com/DarkCurseBreaker/Toolbox/wiki/Installation)
