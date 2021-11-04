@@ -1,1 +1,11 @@
-Welcome to the Toolbox wiki!
+## _**Visit the [Installation]() page for install instructions**_
+
+## Technical Details
+* [Installation](https://github.com/DarkCurseBreaker/Toolbox/wiki/Installation)
+* [Customization]()
+* [Credits]()
+
+## Map Info
+* [Nail Map Details]()
+* [Nail Reborn Map Details]()
+* [Nail Redux Map Details]()
