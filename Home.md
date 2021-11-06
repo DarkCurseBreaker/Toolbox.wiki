@@ -2,8 +2,8 @@
 
 ## Technical Details
 * [Installation](https://github.com/DarkCurseBreaker/Toolbox/wiki/Installation)
-* [Customization]()
-* [Credits]()
+* [Customization](https://github.com/DarkCurseBreaker/Toolbox/wiki/Customization)
+* [Credits](https://github.com/DarkCurseBreaker/Toolbox/wiki/Credits)
 
 ## Map Info
 * [Nail Map Details]()
