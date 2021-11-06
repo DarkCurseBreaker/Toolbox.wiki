@@ -1,0 +1,1 @@
+Most of the map and gameplay customization can be done through the command book
