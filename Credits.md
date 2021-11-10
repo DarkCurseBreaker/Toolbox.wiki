@@ -6,10 +6,17 @@
 ### Feedback/Testing  
 [xSugoix](www.youtube.com/Amnesience)  
 Jikosh  
+GpMidi  
+[TrazLander](www.youtube.com/TrazLander)  
+EuroPP  
+Lasere123456
+Gggorm
 
 ### Special Thanks to  
 [Block_Fortress (builder)](www.youtube.com/blockfortress)  
 [parkervcp (redstone help)](www.youtube.com/parkervcp)  
+Ninjamonkeydog did this sexy tune (Final Fantasy VII victory fanfare) for Rixiot because reasons and supported morally and is really handsome  
+SethBling and FVDisco for the new E. Gun idea
 
 # Nail Reborn
 Thank you Darth_Bobr, [Ksargen](https://www.minecraftforum.net/members/Ksargen/posts), DenusZ, Uil_Karter, Lakswet, Saint_Krou, Indeez_Feed, and Ralina for your amazing work on this map  
