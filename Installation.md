@@ -1,8 +1,5 @@
 # Downloading the Map
-1. Visit the [releases page](https://github.com/DarkCurseBreaker/Toolbox/releases)
-2. Find the latest release, it should be first one on the page
-3. Click on the dropdown labeled, "Assets"
-4. Click on the archive file type you wish to download (.zip or .tar)
+1. Click [here](https://github.com/DarkCurseBreaker/Toolbox/releases/latest/download/Nail.Redux.zip) to download the `.zip` file of the latest release
 
 # Extracting the Map
 1. Right click on the archive file and choose "Extract All"
