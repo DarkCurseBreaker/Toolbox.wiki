@@ -1,4 +1,7 @@
-Most of the map and gameplay customization can be done through the command book (To be added in next version)
+Most of the map and gameplay customization can be done through the command book
+
+#Getting the Command Book
+Type `/function hammer:pre_game/book` into the chat
 
 # Setting and Loading a level
 1. Right click while holding the command book
@@ -7,7 +10,7 @@ Most of the map and gameplay customization can be done through the command book 
 4. Right click while holding the command book again
 5. This will open the first page again which contains the map set and load clickable text
 6. Click on the text which reads, "Click here to set map"
-7. Your chosen level is now loaded!
+7. Your desired level is now loaded!
 
 # Choosing a jingle
 1. Right click while holding the command book
