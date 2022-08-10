@@ -1,6 +1,6 @@
 Most of the map and gameplay customization can be done through the command book
 
-#Getting the Command Book
+# Getting the Command Book
 Type `/function hammer:pre_game/book` into the chat
 
 # Setting and Loading a level
